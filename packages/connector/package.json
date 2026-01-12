@@ -46,7 +46,7 @@
   },
   "devDependencies": {
     "esbuild-loader": "^4.0.3",
-    "tsup": "^8.0.2",
+    "tsup": "^8.3.5",
     "webpack-cli": "^5.1.4"
   },
   "publishConfig": {
